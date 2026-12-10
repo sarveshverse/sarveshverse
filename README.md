@@ -1,10 +1,8 @@
 
-
-
-
-
 # 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
+![DSA](https://img.shields.io/badge/DSA-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=sarveshverse&theme=codeSTACKr&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=sarveshverse&theme=codeSTACKr&hide_border=true)<br/>
@@ -20,7 +18,7 @@
 ![](https://github-contributor-stats.vercel.app/api?username=sarveshverse&limit=5&theme=codeSTACKr&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=sarveshverse&icon=3&color=1)](https://visitcount.itsvg.in)
+<img src="https://readme-typing-svg.demolab.com?font=monospace&size=16&duration=700&pause=450&color=007EC6&center=true&vCenter=true&width=18&height=20&lines=%E2%97%8F" width="18" height="20" alt=""> <img src="https://komarev.com/ghpvc/?username=sarveshverse&color=blue&style=flat-square&label=Profile+views" height="20" alt="GitHub profile views">
 
 
 ## 🌐 Socials:
