@@ -24,5 +24,5 @@
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarvesh-dahake-037bba337) 
+[![Connect with Sarvesh Dahake on LinkedIn](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=17&duration=2200&pause=1200&color=FFFFFF&background=0A66C2&vCenter=true&width=230&height=40&lines=​​​ Connect+on+LinkedIn; 𝗦𝗮𝗿𝘃𝗲𝘀𝗵)](https://www.linkedin.com/in/sarvesh-dahake-037bba337)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
