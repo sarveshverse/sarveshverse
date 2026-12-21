@@ -1,0 +1,31 @@
+name: Contribution snake
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+permissions:
+  contents: write
+concurrency: profile-snake
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: HowardZlh/github-action-shares@a2f1eaa1eeb756108103ece83cf1d0f2ac4f59ad
+        with:
+          source: user
+          target: sarveshverse
+          timezone: Asia/Kolkata
+          snake: daily
+          out-dir: dist
+      - name: Publish both themes
+        run: |
+          test -s dist/snake.svg && test -s dist/snake-dark.svg || exit 1
+          git add -f dist/snake.svg dist/snake-dark.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh contribution snake'
+          git push origin HEAD:main
