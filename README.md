@@ -1,3 +1,4 @@
+<img alt="Animated snake eating a year of @HowardZlh's daily contributions, heading for the nearest active day" src="https://raw.githubusercontent.com/HowardZlh/github-action-shares/output/demo/snake.svg">
 
 # 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E )
